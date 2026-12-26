@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý Lập kế hoạch Chăm sóc Điều dưỡng thông minh",
+  "description": "Ứng dụng hỗ trợ sinh viên Điều dưỡng lập kế hoạch chăm sóc theo chuẩn NANDA với giảng viên lâm sàng AI: phân tích dấu hiệu sinh tồn, 3 chẩn đoán ưu tiên, mục tiêu ngắn/dài hạn và can thiệp điều dưỡng cụ thể.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
